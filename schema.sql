@@ -3,4 +3,12 @@ CREATE TABLE IF NOT EXISTS users (
         name VARCHAR(100) NOT NULL,
         email VARCHAR(225) NOT NULL UNIQUE,
         created_at TIMESTAMPTZ DEFAULT now()
-)
+);
+
+CREATE TABLE IF NOT EXISTS orders (
+        id SERIAL PRIMARY KEY,
+        user_id  INTEGER REFERENCES users(id) ON DELETE CASCADE,
+        total INTEGER NOT NULL,
+        status VARCHAR(20) DEFAULT 'pending',
+        ordered_at TIMESTAMPTZ DEFAULT now()
+);
