@@ -18,3 +18,13 @@ CREATE TABLE IF NOT EXISTS categories (
         name varchar(100) NOT NULL,
       	created_at TIMESTAMPTZ DEFAULT now()
 );
+
+CREATE TABLE IF NOT EXISTS products (
+        id SERIAL PRIMARY KEY,
+        seller_id INTEGER NOT NULL REFERENCES users(id),
+		categories_id INTEGER NOT NULL REFERENCES categories(id) ON UPDATE CASCADE,
+        name VARCHAR(100) NOT NULL,
+        price NUMERIC NOT NULL,
+        stock INTEGER NOT NULL
+);
+
