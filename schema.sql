@@ -12,3 +12,9 @@ CREATE TABLE IF NOT EXISTS orders (
         status VARCHAR(20) DEFAULT 'pending',
         ordered_at TIMESTAMPTZ DEFAULT now()
 );
+
+CREATE TABLE IF NOT EXISTS categories (
+        id SERIAL PRIMARY KEY,
+        name varchar(100) NOT NULL,
+      	created_at TIMESTAMPTZ DEFAULT now()
+);
