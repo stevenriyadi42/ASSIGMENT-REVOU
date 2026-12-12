@@ -13,10 +13,10 @@ INSERT INTO users (name, email) VALUES
 INSERT INTO orders (user_id, total, status) VALUES
 (1, 450000, 'paid'),
 (2, 150000, DEFAULT),
-(3, 240000, 'paid'),
-(1, 550000, DEFAULT),
+(3, 250000, 'paid'),
+(1, 635000, DEFAULT),
 (10, 70000, DEFAULT),
-(6, 250000, 'paid'),
+(6, 240000, 'paid'),
 (1, 1200000, 'paid'),
 (8, 85000, DEFAULT),
 (2, 175000, 'paid'),
