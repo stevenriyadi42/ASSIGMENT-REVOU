@@ -36,3 +36,7 @@ cd ASSIGMENT-REVOU
    - `order_items`
 
 2. Jalankan query dari `queries.sql` untuk fungsi `join` dan `filter`
+
+
+# ERD table for Revoshop_db
+<img width="1706" height="1168" alt="ERD ASSIGNMENT REVOU" src="https://github.com/user-attachments/assets/9a51b465-091d-4993-bc3b-387e31f0e5fb" />
