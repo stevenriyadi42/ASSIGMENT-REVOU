@@ -1,3 +1,7 @@
+# dependecies
+venv/
+.venv/
+
 # Logs
 logs
 *.log
