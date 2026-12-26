@@ -6,7 +6,7 @@ from models import Product, User, Category
 from sqlalchemy.exc import IntegrityError
 
     
-# Hardcoded product data is structured as a list of dictionaries with consistent and meaningful keys (e.g., id, name, price)
+# Hardcoded product data is structured as a list of dictionaries with consistent and meaningful keys (e.g., id, name, price)#
 
 products = [
     {"id": 1, "seller_id": 1, "categories_id": 1, "name": 'Mechanical Keyboard', "price": 450000, "stock": 25},
