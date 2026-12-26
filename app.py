@@ -21,7 +21,7 @@ import routes
 
 
 
-#if __name__ == '__main__': #kepakai kalau dijalankan pakai python app.py, tapi kalau pakai flask run, tidak perlu
+##if __name__ == '__main__': #kepakai kalau dijalankan pakai python app.py, tapi kalau pakai flask run, tidak perlu
    #app.run(debug=True)
 
 
